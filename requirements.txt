@@ -1,4 +1,4 @@
-annotated-doc==0.0.5
+﻿annotated-doc==0.0.5
 anyio==4.16.0
 asttokens==3.0.2
 click==8.5.1
